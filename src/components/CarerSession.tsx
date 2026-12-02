@@ -79,7 +79,7 @@ const CarerSession = () => {
                         <Grid size={{xs: 12, md: 7}}
                               sx={{p: 4, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
                             <Typography variant="overline" color="primary" fontWeight="bold">
-                                Upcoming Event · 活动预告
+                                Event · 活动预告
                             </Typography>
                             <Typography variant="h5" fontWeight="bold" sx={{mb: 1}}>
                                 Carer Information Session
